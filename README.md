@@ -44,10 +44,10 @@ We leverage a diverse set of technologies to deliver robust and scalable solutio
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **Perfecta Consulting Website** | The corporate identity and service portal for Perfecta Consulting. | HTML5, CSS3, JavaScript |
-| **Subscription Tracker** | Application for managing and tracking client subscriptions. | Node.js, Web Technologies |
-| **Dynamics 365 Customizations** | Custom modules and extensions for Business Central (BC). | AL, Microsoft Dynamics |
-| **Retail Analytics** | Advanced reporting dashboards for retail intelligence. | Power BI, Data Analytics |
+| [**Perfecta Consulting Website**](https://github.com/PerfectaConsulting/Website) | The corporate identity and service portal for Perfecta Consulting. | HTML5, CSS3, JavaScript |
+| [**Subscription Tracker**](https://github.com/PerfectaConsulting/SubscriptionTracker) | Application for managing and tracking client subscriptions. | Node.js, Web Technologies |
+| [**Dynamics 365 Customizations**](https://github.com/PerfectaConsulting/Dynamics365-BC) | Custom modules and extensions for Business Central (BC). | AL, Microsoft Dynamics |
+| [**Retail Analytics**](https://github.com/PerfectaConsulting/Retail-Analytics) | Advanced reporting dashboards for retail intelligence. | Power BI, Data Analytics |
 
 ---
 
