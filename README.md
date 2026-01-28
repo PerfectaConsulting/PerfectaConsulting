@@ -44,11 +44,10 @@ We leverage a diverse set of technologies to deliver robust and scalable solutio
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **Retail Analytics** | Comprehensive dashboard for retail insights and forecasting. | Power BI, SQL, Python |
-| **ERP Integration** | Seamless connector between BC and external banking APIs. | AL, Azure Functions |
-| **Corporate Portal** | Modern, responsive web presence for Perfecta Consulting. | React, Tailwind, Node.js |
-
-<!-- Note: I was unable to auto-discover your public repositories. Please update the links above to point to your actual projects! -->
+| **Perfecta Consulting Website** | The corporate identity and service portal for Perfecta Consulting. | HTML5, CSS3, JavaScript |
+| **Subscription Tracker** | Application for managing and tracking client subscriptions. | Node.js, Web Technologies |
+| **Dynamics 365 Customizations** | Custom modules and extensions for Business Central (BC). | AL, Microsoft Dynamics |
+| **Retail Analytics** | Advanced reporting dashboards for retail intelligence. | Power BI, Data Analytics |
 
 ---
 
